@@ -1,0 +1,5 @@
+~$*.docx
+~$*.dotx
+*.tmp
+*.log
+passwords.txt
