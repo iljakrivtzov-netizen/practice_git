@@ -1,1 +1,2 @@
 - Список файлов: README.md, install_guide.md, test_cases.md, analysis.md 
+- Проверено в ООО Техносоюзсервис 
